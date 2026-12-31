@@ -1,6 +1,8 @@
 # Cogindo Markdown Review for Cursor
 
-Connects Cursor to [Markdown Review](https://mdr.cogindo.net), where teams and AI agents write and review Markdown documents together. The agent writes a plan or spec, your team comments and votes on it, and the agent works the feedback in.
+Write specs, design docs, and plans in Markdown and get them reviewed by your team. Agents can draft documents, request reviews, answer comments, and suggest or apply edits.
+
+[Markdown Review](https://mdr.cogindo.net) is where teams and AI agents write and review Markdown documents together. Your agent drafts a plan, spec, or design doc, your team comments and votes on it, and the agent works the feedback in.
 
 ## Setup
 
@@ -8,13 +10,23 @@ You need a Markdown Review account. During the beta, access is limited to invite
 
 1. Install the plugin in Cursor.
 2. Connect the `cogindo-markdown-review` server when Cursor asks you to sign in. Your browser opens.
-3. Sign in and choose what the agent may do: only read, suggest changes, or edit. If you belong to organization drives, you can also limit it to selected locations.
+3. Sign in and choose whether the agent can only read, suggest changes, or edit. If you belong to organization drives, you can also limit it to selected locations.
 
 There are no API keys or variables to configure.
 
 ## Use
 
-Ask the agent things like:
+Your agent can:
+
+- Find, read, and create documents and folders
+- Edit documents directly, or suggest changes for people to accept or reject
+- Request reviews from people and teams, and wait for their votes
+- Read comment threads, answer them, and start new ones
+- See what changed since it last worked on a document
+- List the comments and reviews that are waiting for you
+- Check off tasks in a plan as the work gets done
+
+Try asking:
 
 - "Put this plan into Markdown Review and wait for my review."
 - "Ask the Architects team to review it. Their approval is mandatory."
@@ -31,7 +43,7 @@ Ask the agent things like:
 
 ## Access and privacy
 
-The agent acts on your behalf and never has more access than you do. It cannot vote on reviews, resolve comments, or delete documents, and it can only share documents if you allow that in the app. You can disconnect it at any time on the **Agents** page.
+The agent acts on your behalf and never has more access than you do. Its edits are highlighted so that you can keep or undo them. It cannot vote on reviews, resolve comments, or delete documents, and it can only share documents if you allow that in the app. You can disconnect it at any time on the **Agents** page.
 
 The plugin runs no code on your computer. What the agent sends to the server is covered by the [privacy policy](https://mdr.cogindo.net/legal/privacy) and the [terms](https://mdr.cogindo.net/legal/terms).
 
