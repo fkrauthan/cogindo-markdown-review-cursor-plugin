@@ -1,0 +1,15 @@
+{
+  "name": "cogindo-markdown-review",
+  "displayName": "Cogindo Markdown Review",
+  "version": "1.0.0",
+  "description": "Write specs, design docs, and plans in Markdown and get them reviewed by your team. Agents can draft documents, request reviews, answer comments, and suggest or apply edits.",
+  "author": {
+    "name": "Cogindo Solutions Inc.",
+    "email": "mdr@cogindo.net"
+  },
+  "homepage": "https://mdr.cogindo.net",
+  "repository": "https://github.com/fkrauthan/cogindo-markdown-review-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["markdown", "review", "documents", "collaboration", "comments", "approvals", "specs", "mcp"],
+  "logo": "assets/logo.svg"
+}
