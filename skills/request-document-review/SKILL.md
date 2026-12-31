@@ -5,7 +5,7 @@ description: Put a plan, spec, or design doc into Markdown Review and get it app
 
 # Request a document review
 
-Use the tools of the `cogindo-markdown-review` MCP server. If they are missing or ask for a sign-in, tell the user to connect the server in Cursor's settings first.
+Use the tools of the `cogindo-markdown-review` MCP server. If they are missing or ask for a sign-in, tell the user to connect Cogindo Markdown Review first.
 
 1. Create the document with `create_document`. If it already exists there, find it with `search_documents` and change it with `edit_document` instead. Give the user the link.
 2. Call `request_review` with the people or teams the user named. Reviewers are optional unless the user asks for mandatory ones. If it is unclear who should review, ask. Never guess reviewers, because they get a notification.

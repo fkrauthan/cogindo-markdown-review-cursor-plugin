@@ -12,7 +12,7 @@ You need a Markdown Review account. During the beta, access is limited to invite
 2. Connect the `cogindo-markdown-review` server when Cursor asks you to sign in. Your browser opens.
 3. Sign in and choose whether the agent can only read, suggest changes, or edit. If you belong to organization drives, you can also limit it to selected locations.
 
-There are no API keys or variables to configure.
+You sign in through your browser, and there is nothing else to set up.
 
 ## Use
 
@@ -45,13 +45,9 @@ Try asking:
 
 The agent acts on your behalf and never has more access than you do. Its edits are highlighted so that you can keep or undo them. It cannot vote on reviews, resolve comments, or delete documents, and it can only share documents if you allow that in the app. You can disconnect it at any time on the **Agents** page.
 
-The plugin runs no code on your computer. What the agent sends to the server is covered by the [privacy policy](https://mdr.cogindo.net/legal/privacy) and the [terms](https://mdr.cogindo.net/legal/terms).
+The plugin consists of two skills and the address of the server, and runs no code on your computer. What the agent sends to the server is covered by the [privacy policy](https://mdr.cogindo.net/legal/privacy) and the [terms](https://mdr.cogindo.net/legal/terms).
 
 See the [documentation](https://mdr.cogindo.net/docs/agents) for more.
-
-## Test locally
-
-Copy this repository to `~/.cursor/plugins/local/cogindo-markdown-review` and run **Developer: Reload Window** in Cursor.
 
 ## Support
 

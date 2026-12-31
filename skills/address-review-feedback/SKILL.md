@@ -5,7 +5,7 @@ description: Work through open comments and requested changes on a document in M
 
 # Address review feedback
 
-Use the tools of the `cogindo-markdown-review` MCP server. If they are missing or ask for a sign-in, tell the user to connect the server in Cursor's settings first.
+Use the tools of the `cogindo-markdown-review` MCP server. If they are missing or ask for a sign-in, tell the user to connect Cogindo Markdown Review first.
 
 1. If the user did not name a document, call `list_pending_work` and show what is waiting. Work on threads assigned to the user only if they ask for it.
 2. Read the document with `read_document` and its open threads with `list_threads`. If you worked on it before, call `get_changes_since` to see what others changed.
